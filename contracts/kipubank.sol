@@ -1,8 +1,5 @@
-// SPDX-License-Identifier: UNLICENSED
+// SPDX-License-Identifier: MIT
 pragma solidity ^0.8.13;
-
-
-// Rules to create a contract
 
 // function name (params) visibility mutability payable custom modifiers returns
 /// @notice Thrown when the requested amount exceeds the available balance or the per-withdraw limit.
